@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BTE | Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="hero">
+    <h1>BTE</h1>
+    <p>Money that grows from solid ground.</p>
+    <a class="button" href="#signup">Sign up</a>
+    <a class="button" href="#login">I already have an account</a>
+  </section>
+
+  <section id="login">
+    <h2>Log in</h2>
+    <form data-url="/login">
+      <input name="id" placeholder="Identity card number" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <button>Log in</button>
+      <p></p>
+    </form>
+  </section>
+
+  <section id="signup" class="alt">
+    <h2>Sign up</h2>
+    <form data-url="/register">
+      <input name="id" placeholder="Identity card number" required>
+      <input name="last_name" placeholder="Last name" required>
+      <input name="first_name" placeholder="First name" required>
+      <input name="phone" placeholder="Phone (8 digits)" required>
+      <input name="address" placeholder="Address" required>
+      <input name="email" placeholder="Email" required>
+      <input name="password" type="password" placeholder="Password (8 characters or more)" minlength="8" required>
+      <button>Create my account</button>
+      <p></p>
+    </form>
+  </section>
+
+  <footer>Student project, not affiliated with any real bank.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
